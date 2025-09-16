@@ -11,12 +11,6 @@ import "fmt"
 
 func main() {
     fmt.Println("Hello, Git workflow test!")
+	fmt.Println("This is a modification for testing squash commits.")
 }
-EOF
 
-# Stage & commit
-git add .
-git commit -s -m "JIRA-123: Add initial hello world program"
-
-# Push to main (normal push)
-git push origin main
